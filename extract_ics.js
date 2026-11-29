@@ -46,10 +46,8 @@
   }
 
   function isExcluded(note) {
-    const upper = note.toUpperCase().trim();
-    const hasGruppo = /GRUPPO\s*\d/.test(upper);
-    const isMZ = /^(CANALE\s*)?M\s*-?\s*Z$/.test(upper);
-    return isMZ && !hasGruppo;
+    return !/\b(?:GRUPPO\s*\d+|ADE)\b/i.test(note)
+      && /(?:^|[\s:–—-])(?:CANALE\s+2|(?:CANALE\s*)?M\s*[-–—]?\s*Z)\s*$/i.test(note);
   }
 
   const dayBlocks = document.querySelectorAll("div.col-12.mb-5");
