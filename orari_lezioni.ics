@@ -3,51 +3,6 @@ VERSION:2.0
 PRODID:-//OrariScraper//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:lezione-235007422@orari-scraper
-DTSTAMP:20261130T083000Z
-DTSTART;TZID=Europe/Rome:20261130T083000
-DTEND;TZID=Europe/Rome:20261130T100000
-SUMMARY:BIOLOGIA [B000115]
-LOCATION:Gemelli\, Istituti Biologici
-DESCRIPTION:Docente: PAROLINI ORNELLA\nNote: CANALE A-L
-END:VEVENT
-BEGIN:VEVENT
-UID:lezione-609852838@orari-scraper
-DTSTAMP:20261130T100000Z
-DTSTART;TZID=Europe/Rome:20261130T100000
-DTEND;TZID=Europe/Rome:20261130T113000
-SUMMARY:PROPEDEUTICA BIOCHIMICA [A001775]
-LOCATION:Gemelli\, Istituti Biologici
-DESCRIPTION:Docente: IAZZETTI ANTONIA\nNote: CANALE A-L
-END:VEVENT
-BEGIN:VEVENT
-UID:lezione-467979067@orari-scraper
-DTSTAMP:20261130T114500Z
-DTSTART;TZID=Europe/Rome:20261130T114500
-DTEND;TZID=Europe/Rome:20261130T140000
-SUMMARY:LINGUA INGLESE [A001733]
-LOCATION:Laboratorio linguistico\, Giovanni XXIII
-DESCRIPTION:Docente: BERGER GERIT\nNote: GRUPPO 1
-END:VEVENT
-BEGIN:VEVENT
-UID:lezione-152875678@orari-scraper
-DTSTAMP:20261130T114500Z
-DTSTART;TZID=Europe/Rome:20261130T114500
-DTEND;TZID=Europe/Rome:20261130T140000
-SUMMARY:LINGUA INGLESE [A001733]
-LOCATION:San Luca\, Istituti Biologici
-DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nNote: GRUPPO 2
-END:VEVENT
-BEGIN:VEVENT
-UID:lezione-1029550749@orari-scraper
-DTSTAMP:20261130T114500Z
-DTSTART;TZID=Europe/Rome:20261130T114500
-DTEND;TZID=Europe/Rome:20261130T140000
-SUMMARY:LINGUA INGLESE [A001733]
-LOCATION:Gemelli\, Istituti Biologici
-DESCRIPTION:Docente: RUMBELOW GRAHAM ANTONY\nNote: GRUPPO 4
-END:VEVENT
-BEGIN:VEVENT
 UID:lezione-2008603953@orari-scraper
 DTSTAMP:20261201T083000Z
 DTSTART;TZID=Europe/Rome:20261201T083000
@@ -1170,30 +1125,30 @@ DESCRIPTION:Docente: PAROLINI ORNELLA\nTipo: APPELLO D'ESAME\nFonte: https:
  =0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-7e7a2cba80fc78e00ea56f5a47771d885cb2df33bc073619f5b9999643fc74df@
+UID:esame-0fe7e2e01b1188ed1e68f2d3b5de7e17e915dfb0c7b60f36b6524507c29c3d57@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270202T083000Z
 DTEND:20270202T170000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:1\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-8675b6983afe0c388fe8f6949d8cc19c47ea01f674150440b8fdbd2dc0ce0813@
+UID:esame-61ad8b38a47370db8245b96130833f702bc45121f44f58bcda9afb8514bf96e0@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270204T090000Z
 DTEND:20270204T150000Z
 SUMMARY:CODA D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:San Luca\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: CODA D'ESAME\nFonte: https://ro
- ma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-delle-
- lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=0E8
- D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: CODA D'ESAME\nFonte: http
+ s://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-
+ delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codC
+ dl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-066488dabd2c294550556a889a1652dc47418d811e0b1c81c437fc930cd4d76d@
@@ -1496,30 +1451,30 @@ DESCRIPTION:Docente: PAROLINI ORNELLA\nTipo: APPELLO D'ESAME\nFonte: https:
  =0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-e63ee925f4302ca76279485ba55135c0e09d3e7cad1dbdca14eb6be78e5ac279@
+UID:esame-7ee4de921c39edd59d8fe54e34a33f18ae1c484dd595b8277e4e434f828d17ab@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270216T083000Z
 DTEND:20270216T170000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:1\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-fa236588e0ba3fc329c5225977b72e50068efcd54d854427739d4dac6b8ff8f7@
+UID:esame-fb9431826b877ed820439d5434cd16a3a276b773d88e95d39690d2af7e75e2c1@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270218T090000Z
 DTEND:20270218T150000Z
 SUMMARY:CODA D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Necchi\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: CODA D'ESAME\nFonte: https://ro
- ma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-delle-
- lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=0E8
- D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: CODA D'ESAME\nFonte: http
+ s://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-
+ delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codC
+ dl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-44219332ef105744f394b69e24370a2e095544f774538127e82c46395fa91399@
@@ -1797,30 +1752,30 @@ DESCRIPTION:Docente: POMPEI GIACOMO\nTipo: APPELLO D'ESAME\nFonte: https://
  E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-7afdeb6a0eb28bd6c1ae272b42bbca6d441d24e6def0c86ca6a4901cc6a3d0ca@
+UID:esame-dc27ae1647797cf60b36d1037c6b13d78835ab105345db5aba2085bf8a078507@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270323T083000Z
 DTEND:20270323T170000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Laboratorio linguistico\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-812b46906423467ec3b0b1ea02a53cb522fb24604a63f89786507c986a767dac@
+UID:esame-447f90b2bdda5fa26c979457bfc9c39e8cfa99472a108c1c73a81d208f8824ef@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270324T090000Z
 DTEND:20270324T150000Z
 SUMMARY:CODA D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Moscati\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: CODA D'ESAME\nFonte: https://ro
- ma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-delle-
- lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=0E8
- D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: CODA D'ESAME\nFonte: http
+ s://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-
+ delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codC
+ dl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-2873b9ecc92518a8634ed9418e3ff45f2fbde73c7712db42f52a4d5ec1057a25@
@@ -2110,30 +2065,30 @@ DESCRIPTION:Docente: CECCONI FRANCESCO\nTipo: CODA D'ESAME\nFonte: https://
  E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-1d77dfc076ee2f489c8962fbd3feb2034e65ef6c8b47a381aaa042a7ea7b2852@
+UID:esame-77efe336416630eccfc05a62e16af1c785ce6bf960b0306ec3e5dbe8775bcc08@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270622T073000Z
 DTEND:20270622T160000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:1\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-2c7af7b73338a9da07e48cd76bdb7a01b3a33b5914da6281b77bb3f452de4a20@
+UID:esame-b20f178406cc10f8e65a3153de006dfe21616f6bda3225e977743c019c17747d@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270624T080000Z
 DTEND:20270624T140000Z
 SUMMARY:CODA D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:San Luca\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: CODA D'ESAME\nFonte: https://ro
- ma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-delle-
- lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=0E8
- D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: CODA D'ESAME\nFonte: http
+ s://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-
+ delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codC
+ dl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-b2ae11374cf06ebaac5678ea6cc6d9e19c989a328b70f1871c4cc3157c110908@
@@ -2319,30 +2274,30 @@ DESCRIPTION:Docente: CECCONI FRANCESCO\nTipo: CODA D'ESAME\nFonte: https://
  E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-c1d717d9e1d0bf252b0e75aee4b7be2ee7cb955a3acd6356a4d0f7355569fb1d@
+UID:esame-bf658fd4550a533825ced19dad8cf161ba6cf33e8cf58ad60598bbaf8cef0377@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270706T073000Z
 DTEND:20270706T160000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:1\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-dbf314264b6cd547c17808acc93d8f76f3f2dc1d34173d5bcc54ab3fcb3fa17a@
+UID:esame-e04f5749e6606098978cdf6fad374196ad9c7e12de8668cd1f465ee96b4e6e1d@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270708T080000Z
 DTEND:20270708T140000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Necchi\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-5ba71919229144d7f6c78ffadf344b7546e1689198a3c167074c7d14be5b0745@
@@ -2540,30 +2495,30 @@ DESCRIPTION:Docente: CECCONI FRANCESCO\nTipo: CODA D'ESAME\nFonte: https://
  E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-4b53ff801ebb0dcedd436535d93032c0e2ddabbaaf22bce0ede2c070c096c48d@
+UID:esame-ed50f3a88657aead7fcf9009659d87e2d897194f590eb797d2218e6b49ce7b20@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270907T073000Z
 DTEND:20270907T160000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Laboratorio linguistico\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-4feb5b165a838e055ecdc538e86437021d57d18d3dc77518cf5ed529c3d42c13@
+UID:esame-493997834c5c9f5d0220fe543ea3052b849a2316d01c1b908696a0d89d0f259e@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270909T080000Z
 DTEND:20270909T140000Z
 SUMMARY:CODA D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Moscati\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: CODA D'ESAME\nFonte: https://ro
- ma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-delle-
- lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=0E8
- D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: CODA D'ESAME\nFonte: http
+ s://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-
+ delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codC
+ dl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-2c121b1baa2c39750d32a7f66f3d491135d2d45603bf847e8a255d7e359f4868@
@@ -2775,30 +2730,30 @@ DESCRIPTION:Docente: CECCONI FRANCESCO\nTipo: CODA D'ESAME\nFonte: https://
  E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-90c1c388c26ab3b44264ba2745248caa424fcbe199bcb62c9bc1816ebe47e6be@
+UID:esame-d22db4b1aca02d0433a65af6da361f38d1b583b88a6d9cca4626d23707bcdd41@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270921T073000Z
 DTEND:20270921T160000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Laboratorio linguistico\, Giovanni XXIII
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
-UID:esame-a47ef20016e71df71600c69566dc19bc5ec20d3ad918a83f2ad844d708ad6413@
+UID:esame-30e574c290f26d3d91f6fec07552ddeb4b7a7b7d5334de487edb6fed1931203f@
  orari-scraper
-DTSTAMP:20261028T084033Z
+DTSTAMP:20261201T081927Z
 DTSTART:20270923T080000Z
 DTEND:20270923T140000Z
 SUMMARY:APPELLO D'ESAME: LINGUA INGLESE [A001733]
 LOCATION:Moscati\, Istituti Biologici
-DESCRIPTION:Docente: REGGIANI ENRICO\nTipo: APPELLO D'ESAME\nFonte: https:/
- /roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-orari-del
- le-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&codCdl=
- 0E8D&annoDiCorso=1
+DESCRIPTION:Docente: DI GABRIELE GRAZIELLA\nTipo: APPELLO D'ESAME\nFonte: h
+ ttps://roma.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-e-ora
+ ri-delle-lezioni/RM/calendario-esami?anno=2026&tipo=CDL&codFacolta=75012&c
+ odCdl=0E8D&annoDiCorso=1
 END:VEVENT
 BEGIN:VEVENT
 UID:esame-d122c696357a3497595acdf557bd34f511aa6461f5a04a5fb1e50dce93ccc7b5@
