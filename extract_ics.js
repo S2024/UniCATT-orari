@@ -50,6 +50,10 @@
       && /(?:^|[\s:–—-])(?:CANALE\s+2|(?:CANALE\s*)?M\s*[-–—]?\s*Z)\s*$/i.test(note);
   }
 
+  function isSuspended(note) {
+    return /\blezione\s+sospesa\b/i.test(note);
+  }
+
   const dayBlocks = document.querySelectorAll("div.col-12.mb-5");
   const lessons = [];
   let excludedCount = 0;
@@ -118,6 +122,7 @@
     const description = descriptionParts.join("\\n");
 
     const eventUid = uid(l);
+    const summary = isSuspended(l.note) ? `🚫 ${l.subject}` : l.subject;
 
     ics +=
       "BEGIN:VEVENT\r\n" +
@@ -125,7 +130,7 @@
       `DTSTAMP:${toICSDate(l.year, l.month, l.day, l.startHour, l.startMin)}Z\r\n` +
       `DTSTART;TZID=Europe/Rome:${dtStart}\r\n` +
       `DTEND;TZID=Europe/Rome:${dtEnd}\r\n` +
-      `SUMMARY:${escapeICSField(l.subject)}\r\n` +
+      `SUMMARY:${escapeICSField(summary)}\r\n` +
       (location ? `LOCATION:${escapeICSField(location)}\r\n` : "") +
       (description ? `DESCRIPTION:${description}\r\n` : "") +
       "END:VEVENT\r\n";
